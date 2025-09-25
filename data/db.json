@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": "6",
+      "title": "Fifth post it is",
+      "datetime": "September 25, 2025 9:27:33 PM",
+      "body": "This is my fifth official POST and it is ok"
+    },
+    {
+      "id": "61111",
+      "title": "1st post",
+      "datetime": "September 25, 2025 8:47:18 PM",
+      "body": "first post was good"
+    },
+    {
+      "id": "611111",
+      "title": "try",
+      "datetime": "September 25, 2025 8:47:36 PM",
+      "body": "try try again"
+    },
+    {
+      "id": "6111111",
+      "title": "A title ",
+      "datetime": "September 25, 2025 11:27:57 PM",
+      "body": "a POST"
+    }
+  ]
+}
